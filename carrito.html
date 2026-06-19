@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xuper Aseo | Tu Carrito</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+<div class="logo">
+    <h1><a href="index.html">Xuper <span>Aseo</span></a></h1>
+</div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="login.html">Mi Cuenta</a></li>
+                    <li><a href="carrito.html" class="active"><i class="fas fa-shopping-cart"></i> Carrito</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="carrito-container-page">
+        <div class="section-title">
+            <h2><i class="fas fa-shopping-basket"></i> Tu Carrito de Compras</h2>
+        </div>
+
+        <div class="carrito-layout">
+            <div class="carrito-productos" id="carrito-items-wrapper">
+                <div class="carrito-item-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIDQz6MYDlpG929n6i-u934BR6_6mLiZ-WJQNtMFR07sgYhZZI2VAimwQ&s=10" alt="Detergente" class="cart-item-img">
+                    <div class="cart-item-details">
+                        <h3>Detergente Líquido Xuper 3L</h3>
+                        <p class="cart-item-price">$25.000 COP</p>
+                        <div class="cart-item-qty">
+                            <span>Cantidad: 1</span>
+                        </div>
+                    </div>
+                    <button class="btn-eliminar-item"><i class="fas fa-trash-alt"></i></button>
+                </div>
+            </div>
+
+            <div class="carrito-resumen">
+                <h3>Resumen del Pedido</h3>
+                <div class="resumen-linea">
+                    <span>Subtotal:</span>
+                    <span>$25.000 COP</span>
+                </div>
+                <div class="resumen-linea">
+                    <span>Envío:</span>
+                    <span class="envio-gratis">Gratis</span>
+                </div>
+                <hr>
+                <div class="resumen-linea total">
+                    <span>Total:</span>
+                    <span>$25.000 COP</span>
+                </div>
+                <button class="btn-proceder-pago">Proceder a la Compra <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Xuper Aseo. Todos los derechos reservados.</p>
+    </footer>
+<script src="js/main.js"></script>
+    <script src="js/carrito.js"></script> </body>
+</body>
+</html>

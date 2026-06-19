@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xuper Aseo | Catálogo de Productos de Limpieza</title>
+<link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+<div class="logo">
+    <h1><a href="index.html">Xuper <span>Aseo</span></a></h1>
+</div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="login.html">Mi Cuenta</a></li>
+                    <li class="carrito-link">
+                        <a href="carrito.html">
+                            <i class="fas fa-shopping-cart"></i> Carrito
+                            <span id="carrito-contador" class="contador">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h2>Soluciones de Limpieza Profesionales</h2>
+            <p>Los mejores productos químicos y utensilios para el hogar o tu negocio en un solo lugar.</p>
+        </div>
+    </section>
+
+    <main class="catalogo-container">
+        <div class="section-title">
+            <h2>Nuestro Catálogo</h2>
+            <p>Productos configurados en Pesos Colombianos (COP) con stock actualizado en tiempo real.</p>
+        </div>
+
+        <div id="contenedor-productos" class="productos-grid">
+            <div class="loading-state">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>Cargando catálogo de Xuper Aseo desde la base de datos...</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Xuper Aseo. Todos los derechos reservados.</p>
+            <p>Desarrollado como plataforma e-commerce profesional.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

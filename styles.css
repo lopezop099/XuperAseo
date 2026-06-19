@@ -1,0 +1,555 @@
+/* ==========================================
+   ESTILOS GLOBALES - XUPER ASEO
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* NAVBAR / ENCABEZADO */
+.main-header {
+    background-color: #0056b3;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo h1 span {
+    color: #00d2ff;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navigation a:hover, .navigation a.active {
+    color: #00d2ff;
+}
+
+/* BANNER HERO */
+.hero-banner {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 40px;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* CONTENEDOR DEL CATÁLOGO */
+.catalogo-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    color: #0056b3;
+    margin-bottom: 5px;
+}
+
+/* 🌟 GRID DE PRODUCTOS (Distribución Horizontal en Filas) */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* TARJETA DE PRODUCTO */
+.producto-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.producto-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #eaeaea; /* Color de respaldo si la imagen falla */
+}
+
+.producto-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.producto-titulo {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.producto-descripcion {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    flex-grow: 1;
+}
+
+.producto-precio {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+/* BOTONES */
+.producto-acciones {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-ver {
+    display: inline-block;
+    padding: 10px;
+    border: 1px solid #007bff;
+    color: #007bff;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    flex: 1;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.btn-ver:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-agregar {
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    flex: 1.5;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-agregar:hover {
+    background-color: #218838;
+}
+
+/* ESTADOS */
+.loading-state {
+    text-align: center;
+    grid-column: 1 / -1;
+    padding: 40px;
+    color: #666;
+}
+
+/* FOOTER */
+.main-footer {
+    background-color: #222;
+    color: #888;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   ESTILOS ADICIONALES: LOGIN Y CARRITO
+   ========================================== */
+
+/* LOGIN CONFIGURACIÓN */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 20px;
+}
+
+.auth-card {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.auth-card h2 {
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.auth-card p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.auth-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.input-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon i {
+    position: absolute;
+    left: 15px;
+    color: #007bff;
+}
+
+.input-icon input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.input-icon input:focus {
+    border-color: #007bff;
+}
+
+.btn-auth {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-auth:hover {
+    background-color: #0056b3;
+}
+
+.auth-footer {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.auth-footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* CARRITO CONFIGURACIÓN */
+.carrito-container-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.carrito-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .carrito-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.carrito-productos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.carrito-item-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+}
+
+.cart-item-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+}
+
+.cart-item-details h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.cart-item-price {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.btn-eliminar-item {
+    background: none;
+    border: none;
+    color: #dc3545;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.3s;
+}
+
+.btn-eliminar-item:hover {
+    color: #a71d2a;
+}
+
+.carrito-resumen {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+    height: fit-content;
+}
+
+.carrito-resumen h3 {
+    margin-bottom: 20px;
+    color: #222;
+    border-bottom: 2px solid #f4f7f6;
+    padding-bottom: 10px;
+}
+
+.resumen-linea {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.envio-gratis {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.resumen-linea.total {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #222;
+    margin-top: 15px;
+}
+
+.btn-proceder-pago {
+    width: 100%;
+    padding: 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+.btn-proceder-pago:hover {
+    background: #218838;
+}
+
+/* ==========================================
+   CORRECCIÓN DE IMÁGENES Y PÁGINA DE DETALLES
+   ========================================== */
+
+/* Ajuste para que los envases no se corten */
+.producto-img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain; /* Evita el recorte */
+    padding: 15px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Hacer que toda la tarjeta sea cliqueable visualmente */
+.productos-grid .producto-card {
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Enlace del logo limpio sin subrayado */
+.logo h1 a {
+    color: white;
+    text-decoration: none;
+}
+.logo h1 a span {
+    color: #00d2ff;
+}
+
+/* ESTILOS PARA LA PÁGINA: producto.html (Detalle de Producto) */
+.detalle-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .detalle-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+.detalle-img-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #f0f0f0;
+}
+
+.detalle-img-container img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+.detalle-info-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.detalle-info-panel h2 {
+    font-size: 2.2rem;
+    color: #0056b3;
+    margin-bottom: 15px;
+}
+
+.detalle-categoria {
+    display: inline-block;
+    background: #e1f0ff;
+    color: #007bff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    width: fit-content;
+}
+
+.detalle-descripcion-larga {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 1.05rem;
+}
+
+.detalle-precio-grande {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #28a745;
+    margin-bottom: 25px;
+}
+
+.detalle-acciones-panel {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-volver-atras {
+    padding: 12px 20px;
+    background: #f4f7f6;
+    color: #555;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-volver-atras:hover {
+    background: #eaeaea;
+}
